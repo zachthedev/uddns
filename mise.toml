@@ -17,7 +17,7 @@
 # actionlint and zizmor attest their releases, so mise.lock records provenance
 # and every install verifies the artifact against the attestation.
 actionlint = "1.7.12"
-zizmor = "1.30.1"
+zizmor = "1.33.1"
 # shellcheck and taplo carry no attestation. Each is a checksum in a pinned
 # tree: mise.lock records the sha256 of the artifact, and the lockfile is
 # reviewed with the bump that rewrites it. taplo's release predates GitHub's
@@ -25,7 +25,7 @@ zizmor = "1.30.1"
 # records no checksum for it. Its checksum lines are the sha256 of the
 # artifact at each recorded url, computed once from a download, and a relock
 # keeps them. A bump to a release that carries a digest removes the exception.
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 taplo = "0.10.0"
 
 [tool_config]
